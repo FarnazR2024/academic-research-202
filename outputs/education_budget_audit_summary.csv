@@ -1,0 +1,16 @@
+Check,Result
+Observations,372
+Provinces,31
+Years,12
+First year,1390
+Last year,1401
+Missing ECEE,294
+Missing ECAE,68
+Missing aggregate,58
+Reconstruction candidates,236
+Positive residuals,0
+Zero residuals not imputed,236
+Negative residuals,0
+Complete component rows,67
+Sum mismatches,0
+ECEE values imputed,0
